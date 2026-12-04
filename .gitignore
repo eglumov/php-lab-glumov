@@ -1,0 +1,5 @@
+# Зависимости и автозагрузчик Composer генерируются командой composer dump-autoload
+/vendor/
+# Файлы IDE
+.idea/
+.vscode/
